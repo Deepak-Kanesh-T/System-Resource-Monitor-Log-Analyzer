@@ -1,0 +1,6 @@
+CPU_THRESHOLD = 80
+MEMORY_THRESHOLD = 80
+DISK_THRESHOLD = 90
+
+LOG_FILE = "logs/system.log"
+INTERVAL = 2  # seconds
